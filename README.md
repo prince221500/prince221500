@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/about.svg" width="100%" alt="CSE graduate, Class of 2026. Based in Bengaluru. Learning and building on GitHub. CSE graduate from the Class of 2026, based in Bengaluru. I use GitHub to learn, practice and build. You can find my work in my repositories. Right now: learning and building in Bengaluru.">
+  <img src="assets/about.svg" width="100%" alt="CSE graduate, Class of 2026. Based in Bengaluru. Learning and building on GitHub. CSE graduate from the Class of 2026, based in Bengaluru. I use GitHub to learn, practice and build. You can find my work in my repositories. Right now:  learning and building in Bengaluru.">
 </p>
 
 <p align="center">
